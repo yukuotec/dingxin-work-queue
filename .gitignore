@@ -1,0 +1,14 @@
+# Token storage
+tokens.json
+token_cache.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
